@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.leefast-ai/vela",
+  "title": "Vela Design System",
+  "description": "React 19 + Tailwind v4 design system MCP: 17 tools and 286 free MIT components, blocks, templates.",
+  "websiteUrl": "https://vela.leefast.com",
+  "repository": {
+    "url": "https://github.com/leefast-ai/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/vela"
+  },
+  "version": "1.2.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vela.leefast.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional Bearer license token for Pro blocks and templates (leave empty for 286 MIT-free assets)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
