@@ -113,3 +113,16 @@ brew tap leefast-ai/tap
 - **System Status**: https://status.leefast.com
 - **LLMs Index**: https://leefast.com/llms.txt
 - **Support**: support@leefast.com
+
+## Glama MCP Connectors & Online Inspector
+
+All 6 hosted Leefast Streamable HTTP servers are indexed on [Glama MCP Connectors](https://glama.ai/mcp/connectors) so you can browse tool schemas, inspect independent quality scores, and test live endpoints in [Glama MCP Inspector](https://glama.ai/mcp/inspector) before configuring your IDE:
+
+| Server | Auth | Glama Score & Inspector |
+| --- | --- | --- |
+| **Vela** (`io.github.leefast-ai/vela`) | Zero-auth (`🔓`) | [![Vela MCP connector](https://glama.ai/mcp/connectors/io.github.leefast-ai/vela/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.leefast-ai/vela) |
+| **Audit** (`io.github.leefast-ai/audit`) | Zero-auth (`🔓`) | [![Audit MCP connector](https://glama.ai/mcp/connectors/io.github.leefast-ai/audit/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.leefast-ai/audit) |
+| **Crawl** (`io.github.leefast-ai/crawl`) | Zero-auth (`🔓`) | [![Crawl MCP connector](https://glama.ai/mcp/connectors/io.github.leefast-ai/crawl/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.leefast-ai/crawl) |
+| **Parse** (`io.github.leefast-ai/parse`) | Free tier / API key | [![Parse MCP connector](https://glama.ai/mcp/connectors/io.github.leefast-ai/parse/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.leefast-ai/parse) |
+| **Vox** (`io.github.leefast-ai/vox`) | Free tier / API key | [![Vox MCP connector](https://glama.ai/mcp/connectors/io.github.leefast-ai/vox/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.leefast-ai/vox) |
+| **Pixel** (`io.github.leefast-ai/pixel`) | Free tier / API key | [![Pixel MCP connector](https://glama.ai/mcp/connectors/io.github.leefast-ai/pixel/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.leefast-ai/pixel) |
